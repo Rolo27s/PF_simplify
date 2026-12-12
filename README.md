@@ -8,6 +8,7 @@ Visualizador web básico para consultar rangos preflop de poker.
 - Modo día y noche.
 - RNG de 0 a 100 con actualización automática configurable.
 - Generación manual de un nuevo número.
+- Zoom centrado por click (o Enter/Espacio) en cada rango, con fondo oscurecido.
 - Rangos configurables mediante JSON.
 
 ## Ejecutar el proyecto

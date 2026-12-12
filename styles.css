@@ -37,6 +37,19 @@ body {
   color: var(--text);
 }
 
+body.zoom-active {
+  overflow: hidden;
+}
+
+body.zoom-active::before {
+  content: "";
+  position: fixed;
+  z-index: 20;
+  inset: 0;
+  background: rgb(0 0 0 / 55%);
+  backdrop-filter: blur(2px);
+}
+
 button,
 input {
   font: inherit;
@@ -193,12 +206,45 @@ main {
 }
 
 .range-card {
+  position: relative;
   min-width: 0;
   overflow: hidden;
   border: 1px solid var(--border);
   border-radius: 14px;
   background: var(--surface);
   box-shadow: var(--shadow);
+  cursor: zoom-in;
+  transition:
+    transform 180ms ease,
+    box-shadow 180ms ease,
+    border-color 180ms ease;
+  transform-origin: center;
+}
+
+.range-card:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.range-card--zoomed {
+  position: fixed;
+  z-index: 30;
+  top: 50%;
+  left: 50%;
+  width: min(94vw, 1280px);
+  max-height: 92vh;
+  overflow: auto;
+  border-color: color-mix(in srgb, var(--accent) 45%, var(--border));
+  box-shadow: 0 16px 38px rgb(0 0 0 / 30%);
+  cursor: zoom-out;
+  transform: translate(-50%, -50%);
+}
+
+.range-card--zoomed img {
+  height: auto;
+  max-height: calc(92vh - 60px);
+  object-fit: contain;
+  aspect-ratio: auto;
 }
 
 .range-card h3 {
@@ -286,5 +332,11 @@ main {
 @media (prefers-reduced-motion: no-preference) {
   .rng-readout output {
     transition: color 120ms ease;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .range-card {
+    transition: none;
   }
 }

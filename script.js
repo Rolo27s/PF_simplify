@@ -11,6 +11,7 @@ const rangeTemplate = document.querySelector("#range-template");
 const status = document.querySelector("#status");
 
 let rngTimer;
+let zoomedRangeCard = null;
 
 function generateRandomNumber() {
   const value = new Uint32Array(1);
@@ -67,9 +68,45 @@ function createRangeCard(range) {
   if (typeof range.blockStyle === "string" && range.blockStyle.trim() !== "") {
     article.classList.add(`range-card--${range.blockStyle.trim()}`);
   }
+  article.tabIndex = 0;
+  article.setAttribute("role", "button");
+  article.setAttribute("aria-pressed", "false");
+  article.setAttribute("aria-label", `Ampliar rango ${range.title}`);
   image.src = range.src;
   image.alt = range.alt || `Visualización del rango ${range.title}`;
   return card;
+}
+
+function updateRangeCardAccessibility(card, isZoomed) {
+  const title = card.querySelector("h3")?.textContent?.trim() || "rango";
+  card.setAttribute("aria-pressed", String(isZoomed));
+  card.setAttribute(
+    "aria-label",
+    isZoomed ? `Reducir rango ${title}` : `Ampliar rango ${title}`,
+  );
+}
+
+function closeZoomedRange() {
+  if (!zoomedRangeCard) {
+    return;
+  }
+  zoomedRangeCard.classList.remove("range-card--zoomed");
+  updateRangeCardAccessibility(zoomedRangeCard, false);
+  zoomedRangeCard = null;
+  document.body.classList.remove("zoom-active");
+}
+
+function toggleRangeZoom(card) {
+  if (zoomedRangeCard && zoomedRangeCard !== card) {
+    zoomedRangeCard.classList.remove("range-card--zoomed");
+    updateRangeCardAccessibility(zoomedRangeCard, false);
+  }
+
+  const isNowZoomed = !card.classList.contains("range-card--zoomed");
+  card.classList.toggle("range-card--zoomed", isNowZoomed);
+  updateRangeCardAccessibility(card, isNowZoomed);
+  zoomedRangeCard = isNowZoomed ? card : null;
+  document.body.classList.toggle("zoom-active", Boolean(zoomedRangeCard));
 }
 
 async function loadRanges() {
@@ -118,6 +155,38 @@ rngInterval.addEventListener("input", () => {
   }
 });
 themeToggle.addEventListener("click", toggleTheme);
+rangesGrid.addEventListener("click", (event) => {
+  const card = event.target.closest(".range-card");
+  if (!card || !rangesGrid.contains(card)) {
+    return;
+  }
+  toggleRangeZoom(card);
+});
+rangesGrid.addEventListener("keydown", (event) => {
+  if (event.key !== "Enter" && event.key !== " ") {
+    return;
+  }
+  const card = event.target.closest(".range-card");
+  if (!card || !rangesGrid.contains(card)) {
+    return;
+  }
+  event.preventDefault();
+  toggleRangeZoom(card);
+});
+document.addEventListener("click", (event) => {
+  if (!zoomedRangeCard) {
+    return;
+  }
+  if (event.target.closest(".range-card--zoomed")) {
+    return;
+  }
+  closeZoomedRange();
+});
+document.addEventListener("keydown", (event) => {
+  if (event.key === "Escape") {
+    closeZoomedRange();
+  }
+});
 
 setSavedTheme();
 generateRandomNumber();
