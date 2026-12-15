@@ -21,85 +21,85 @@
       "alt": "Rango de open raise desde SB a 3bb"
     },
     {
-      "title": "31 · Early vs 3Bet IP",
-      "src": "assets/images/31_Early2_vs_3bet_IP_0.png",
+      "title": "01a · Early vs 3Bet from IP",
+      "src": "assets/images/10_Early_vs_3bet_from_IP_0.png",
       "alt": "Rango de Early contra 3Bet en posición"
     },
     {
-      "title": "32 · CO vs 3Bet IP",
-      "src": "assets/images/32_CO_vs_3bet_IP_0.png",
+      "title": "02a · CO vs 3Bet from IP",
+      "src": "assets/images/11_CO_vs_3bet_from_IP_0.png",
       "alt": "Rango de CO contra 3Bet en posición"
     },
     {
-      "title": "00 · Empty",
+      "title": "00a · Empty",
       "src": "assets/images/00_blank_space_0.png",
       "alt": "Rango en blanco",
       "blockStyle": "empty"
     },
     {
-      "title": "33 · SB vs 3Bet IP",
-      "src": "assets/images/33_SB_vs_3bet_IP_0.png",
+      "title": "04a · SB vs BB 3Bet IP",
+      "src": "assets/images/12_SB_vs_3bet_from_IP_0.png",
       "alt": "Rango de SB contra 3Bet en posición"
     },
     {
-      "title": "34 · Early vs 3Bet OOP",
-      "src": "assets/images/34_Early2_vs_3bet_OOP_0.png",
+      "title": "01b · Early vs 3Bet from Blinds",
+      "src": "assets/images/13_Early_vs_3bet_from_Blinds_0.png",
       "alt": "Rango de Early contra 3Bet fuera de posición"
     },
     {
-      "title": "35 · CO vs 3Bet OOP",
-      "src": "assets/images/35_CO_vs_3bet_OOP_0.png",
+      "title": "02b · CO vs 3Bet from Blinds",
+      "src": "assets/images/14_CO_vs_3bet_from_Blinds_0.png",
       "alt": "Rango de CO contra 3Bet fuera de posición"
     },
     {
-      "title": "36 · BTN vs 3Bet OOP",
-      "src": "assets/images/36_BTN_vs_3bet_OOP_0.png",
+      "title": "03b · BTN vs 3Bet from Blinds",
+      "src": "assets/images/15_BTN_vs_3bet_from_Blinds_0.png",
       "alt": "Rango de BTN contra 3Bet fuera de posición"
     },
     {
-      "title": "07 · ROL (22% and 30%)",
+      "title": "05 · ROL (22% and 30%)",
       "src": "assets/images/07_ROL_0.png",
       "alt": "Rango de ROL",
       "blockStyle": "rol"
     },
     {
-      "title": "05 · Defensa BB vs MP",
-      "src": "assets/images/11b_defensa_BB_vs_MP_0.png",
-      "alt": "Rango de defensa de BB contra una apertura desde MP",
+      "title": "06 · Defensa BB vs Early",
+      "src": "assets/images/20_BB_Defend_vs_OR_Early_0.png",
+      "alt": "Rango de defensa de BB contra una apertura desde Early",
       "blockStyle": "bb-defense"
     },
     {
-      "title": "06 · Defensa BB vs CO",
-      "src": "assets/images/12b_defensa_BB_vs_CO_0.png",
+      "title": "07 · Defensa BB vs CO",
+      "src": "assets/images/21_BB_Defend_vs_OR_CO_0.png",
       "alt": "Rango de defensa de BB contra una apertura desde CO",
       "blockStyle": "bb-defense"
     },
     {
-      "title": "07 · Defensa BB vs BTN",
-      "src": "assets/images/13b_defensa_BB_vs_BTN_0.png",
+      "title": "08 · Defensa BB vs BTN",
+      "src": "assets/images/22_BB_Defend_vs_OR_BTN_0.png",
       "alt": "Rango de defensa de BB contra una apertura desde BTN",
       "blockStyle": "bb-defense"
     },
     {
-      "title": "08 · Defensa BB vs SB",
-      "src": "assets/images/14b_defensa_BB_vs_SB_0.png",
+      "title": "09 · Defensa BB vs SB",
+      "src": "assets/images/23_BB_Defend_vs_OR_SB_0.png",
       "alt": "Rango de defensa de BB contra una apertura desde SB",
       "blockStyle": "bb-defense"
     },
     {
-      "title": "11 · 3Bet SB vs Early",
+      "title": "10 · 3Bet SB vs Early",
       "src": "assets/images/23b_3bet_vs_Early_Hero_SB_0.png",
       "alt": "Rango de 3Bet de SB contra Early",
       "blockStyle": "sb-3bet"
     },
     {
-      "title": "12 · 3Bet SB vs CO",
+      "title": "11 · 3Bet SB vs CO",
       "src": "assets/images/24b_3bet_vs_CO_Hero_SB_0.png",
       "alt": "Rango de 3Bet de SB contra CO",
       "blockStyle": "sb-3bet"
     },
     {
-      "title": "13 · 3Bet SB vs BTN",
+      "title": "12 · 3Bet SB vs BTN",
       "src": "assets/images/25b_3bet_vs_BTN_Hero_SB_0.png",
       "alt": "Rango de 3Bet de SB contra BTN",
       "blockStyle": "sb-3bet"
@@ -111,20 +111,20 @@
       "blockStyle": "empty"
     },
     {
-      "title": "20b · Early vs Early",
-      "src": "assets/images/20b_3bet_vs_EP_Hero_IP_0.png",
+      "title": "13b · Early vs Early",
+      "src": "assets/images/30_Early_vs_Early_0.png",
       "alt": "Rango de Early contra Early",
       "blockStyle": "3bet-IP"
     },
     {
-      "title": "21b · CO vs Early",
-      "src": "assets/images/21b_3bet_vs_MP_Hero_IP_0.png",
+      "title": "14 · CO vs Early",
+      "src": "assets/images/31_CO_vs_Early_0.png",
       "alt": "Rango de CO contra Early",
       "blockStyle": "3bet-IP"
     },
     {
-      "title": "22b · BTN vs CO",
-      "src": "assets/images/22b_3bet_vs_CO_Hero_IP_0.png",
+      "title": "15 · BTN vs CO",
+      "src": "assets/images/32_BTN_vs_CO_0.png",
       "alt": "Rango de BTN contra CO",
       "blockStyle": "3bet-IP"
     },
@@ -135,19 +135,28 @@
       "blockStyle": "empty"
     },
     {
-      "title": "40 · Open 4Bet",
-      "src": "assets/images/40_Open_4bet_0.png",
-      "alt": "Rango de Open 4Bet"
+      "title": "16 · Open 4Bet vs Early",
+      "src": "assets/images/40_open_4bet_vs_early_0.png",
+      "alt": "Rango de Open 4Bet vs Early",
+      "blockStyle": "open-4bet"
     },
     {
-      "title": "HU ·  Small Blind",
-      "src": "assets/images/90_HU_SB_0.png",
-      "alt": "Rango de Small Blind en Heads Up"
+      "title": "17 · Open 4Bet vs BTN-SB",
+      "src": "assets/images/41_open_4bet_vs_BTN-SB_0.png",
+      "alt": "Rango de Open 4Bet vs BTN-SB",
+      "blockStyle": "open-4bet"
     },
     {
-      "title": "HU ·  Big Blind",
-      "src": "assets/images/91_HU_BB_0.png",
-      "alt": "Rango de Big Blind en Heads Up"
+      "title": "18 · HU ·  Small Blind",
+      "src": "assets/images/50_HU_SB_0.png",
+      "alt": "Rango de Small Blind en Heads Up",
+      "blockStyle": "hu-sb"
+    },
+    {
+      "title": "18 · HU ·  Big Blind",
+      "src": "assets/images/51_HU_BB_0.png",
+      "alt": "Rango de Big Blind en Heads Up",
+      "blockStyle": "hu-bb"
     }
   ]
 }
