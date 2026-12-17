@@ -1,6 +1,6 @@
 const RNG_MIN = 0;
 const RNG_MAX = 100;
-const DEFAULT_INTERVAL_SECONDS = 5;
+const DEFAULT_INTERVAL_SECONDS = 15;
 
 const rngValue = document.querySelector("#rng-value");
 const rngInterval = document.querySelector("#rng-interval");
