@@ -88,19 +88,19 @@
     },
     {
       "title": "10 · 3Bet SB vs Early",
-      "src": "assets/images/23b_3bet_vs_Early_Hero_SB_0.png",
+      "src": "assets/images/24_SB_vs_Early_0.png",
       "alt": "Rango de 3Bet de SB contra Early",
       "blockStyle": "sb-3bet"
     },
     {
       "title": "11 · 3Bet SB vs CO",
-      "src": "assets/images/24b_3bet_vs_CO_Hero_SB_0.png",
+      "src": "assets/images/25_SB_vs_CO_0.png",
       "alt": "Rango de 3Bet de SB contra CO",
       "blockStyle": "sb-3bet"
     },
     {
       "title": "12 · 3Bet SB vs BTN",
-      "src": "assets/images/25b_3bet_vs_BTN_Hero_SB_0.png",
+      "src": "assets/images/26_SB_vs_BTN_0.png",
       "alt": "Rango de 3Bet de SB contra BTN",
       "blockStyle": "sb-3bet"
     },
