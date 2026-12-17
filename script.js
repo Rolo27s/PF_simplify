@@ -8,7 +8,7 @@ const rngRefresh = document.querySelector("#rng-refresh");
 const themeToggle = document.querySelector("#theme-toggle");
 const rangesGrid = document.querySelector("#ranges-grid");
 const rangeTemplate = document.querySelector("#range-template");
-const status = document.querySelector("#status");
+const statusMessage = document.querySelector("#status");
 
 let rngTimer;
 let zoomedRangeCard = null;
@@ -118,7 +118,7 @@ async function loadRanges() {
 
     const manifest = await response.json();
     if (!Array.isArray(manifest.ranges)) {
-      throw new Error('El manifiesto debe incluir una lista "ranges".');
+      throw new TypeError('El manifiesto debe incluir una lista "ranges".');
     }
 
     for (const range of manifest.ranges) {
@@ -133,15 +133,15 @@ async function loadRanges() {
       rangesGrid.append(createRangeCard(range));
     }
 
-    status.hidden = true;
+    statusMessage.hidden = true;
     if (manifest.ranges.length === 0) {
-      status.hidden = false;
-      status.textContent = "Aún no hay rangos configurados en assets/ranges.json.";
+      statusMessage.hidden = false;
+      statusMessage.textContent = "Aún no hay rangos configurados en assets/ranges.json.";
     }
   } catch (error) {
-    status.hidden = false;
-    status.classList.add("error");
-    status.textContent = error instanceof Error
+    statusMessage.hidden = false;
+    statusMessage.classList.add("error");
+    statusMessage.textContent = error instanceof Error
       ? error.message
       : "No se pudieron cargar los rangos.";
   }
@@ -191,4 +191,4 @@ document.addEventListener("keydown", (event) => {
 setSavedTheme();
 generateRandomNumber();
 scheduleRng();
-loadRanges();
+await loadRanges();

@@ -6,8 +6,9 @@
     <meta name="color-scheme" content="dark light">
     <meta name="theme-color" content="#111318">
     <title>Preflop ranges</title>
+    <link rel="icon" href="favicon.ico" sizes="any">
     <link rel="stylesheet" href="styles.css">
-    <script src="script.js" defer></script>
+    <script type="module" src="script.js"></script>
   </head>
   <body>
     <header class="site-header">
@@ -30,7 +31,7 @@
               min="1"
               max="3600"
               step="1"
-              value="5"
+              value="15"
               inputmode="numeric"
               aria-describedby="rng-unit"
             >
@@ -56,14 +57,14 @@
     </header>
 
     <main>
-      <div id="status" class="status" role="status">Cargando rangos…</div>
+      <output id="status" class="status" aria-live="polite">Cargando rangos…</output>
       <section id="ranges-grid" class="ranges-grid" aria-label="Rangos preflop"></section>
     </main>
 
     <template id="range-template">
       <article class="range-card">
-        <h3></h3>
-        <img loading="lazy" decoding="async">
+        <h3>Rango</h3>
+        <img loading="lazy" decoding="async" alt="Rango preflop">
       </article>
     </template>
   </body>
